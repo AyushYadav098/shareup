@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Environment variables (YOUR PASSWORDS - never upload!)
+.env
+
+# User uploaded files
+uploads/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Swap files
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

@@ -1,0 +1,48 @@
+.book-ride-page { min-height: 100vh; background: radial-gradient(ellipse at 40% 0%, #1a0b2e 0%, var(--ink) 55%); }
+.book-ride-main { max-width: 1100px; margin: 0 auto; padding: 32px 24px; }
+.book-ride-header { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 24px; }
+.back-btn { background: none; border: none; color: var(--text-muted); font-family: 'Jost', sans-serif; font-size: 13px; cursor: pointer; padding: 0; margin-top: 6px; white-space: nowrap; transition: color 0.2s; }
+.back-btn:hover { color: var(--gold); }
+.book-ride-title { font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 700; color: #CE93D8; }
+.book-ride-sub { font-family: 'Cormorant Garamond', serif; font-size: 15px; color: var(--text-muted); margin-top: 4px; }
+
+.ride-search { width: 100%; padding: 12px 20px; background: rgba(156,39,176,0.06); border: 1px solid rgba(156,39,176,0.2); border-radius: 100px; color: var(--cream); font-family: 'Jost', sans-serif; font-size: 14px; outline: none; margin-bottom: 28px; transition: border-color 0.2s; }
+.ride-search:focus { border-color: #9C27B0; }
+.ride-search::placeholder { color: var(--text-muted); }
+
+.book-ride-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+@media (max-width: 768px) { .book-ride-columns { grid-template-columns: 1fr; } }
+
+.ride-col { display: flex; flex-direction: column; gap: 14px; }
+.ride-col-header { display: flex; justify-content: space-between; align-items: center; }
+.ride-col-title { font-family: 'Playfair Display', serif; font-size: 18px; color: #CE93D8; }
+.add-btn { padding: 7px 16px; background: rgba(156,39,176,0.1); border: 1px solid rgba(156,39,176,0.4); border-radius: 100px; color: #CE93D8; font-family: 'Jost', sans-serif; font-size: 12px; font-weight: 600; cursor: pointer; transition: all 0.2s; letter-spacing: 1px; }
+.add-btn:hover { background: rgba(156,39,176,0.2); }
+
+.ride-form { background: rgba(156,39,176,0.04); border: 1px solid rgba(156,39,176,0.2); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 12px; animation: fadeUp 0.2s ease; }
+
+.ride-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px; animation: fadeUp 0.3s ease; transition: border-color 0.2s; }
+.ride-card:hover { border-color: rgba(156,39,176,0.35); }
+
+.ride-card-route { display: flex; align-items: center; gap: 8px; font-family: 'Playfair Display', serif; }
+.ride-from, .ride-to { font-size: 16px; font-weight: 600; color: var(--cream); }
+.ride-arrow { color: #9C27B0; font-size: 18px; }
+
+.ride-card-details { display: flex; flex-wrap: wrap; gap: 10px; }
+.ride-card-details span { font-size: 12px; color: var(--text-muted); background: rgba(255,255,255,0.04); padding: 4px 10px; border-radius: 100px; border: 1px solid rgba(255,255,255,0.08); }
+.free-tag { color: var(--success) !important; border-color: rgba(76,175,80,0.3) !important; background: rgba(76,175,80,0.08) !important; }
+
+.ride-desc { font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+
+.ride-card-footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+.ride-author { display: flex; align-items: center; gap: 8px; }
+.ride-avatar { width: 28px; height: 28px; border-radius: 50%; background: rgba(156,39,176,0.2); display: flex; align-items: center; justify-content: center; font-size: 12px; color: #CE93D8; overflow: hidden; border: 1px solid rgba(156,39,176,0.3); }
+.ride-avatar img { width: 100%; height: 100%; object-fit: cover; }
+.ride-author-name { font-size: 12px; font-weight: 600; color: var(--cream); }
+.ride-author-sub { font-size: 11px; color: var(--text-muted); }
+.ride-actions { display: flex; gap: 8px; }
+.ride-contact-btn { padding: 7px 14px; background: rgba(156,39,176,0.1); border: 1px solid rgba(156,39,176,0.3); border-radius: 8px; color: #CE93D8; font-family: 'Jost', sans-serif; font-size: 12px; text-decoration: none; transition: all 0.2s; }
+.ride-contact-btn:hover { background: rgba(156,39,176,0.2); }
+.ride-delete-btn { padding: 7px 14px; background: rgba(214,78,78,0.08); border: 1px solid rgba(214,78,78,0.3); border-radius: 8px; color: #D64E4E; font-family: 'Jost', sans-serif; font-size: 12px; cursor: pointer; transition: all 0.2s; }
+.ride-delete-btn:hover { background: rgba(214,78,78,0.15); }
+.ride-loading, .ride-empty { text-align: center; padding: 32px; color: var(--text-muted); font-size: 13px; border: 1px dashed rgba(156,39,176,0.15); border-radius: 14px; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 16px; }

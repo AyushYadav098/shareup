@@ -1,0 +1,30 @@
+.landing { min-height: 100vh; background: radial-gradient(ellipse at 30% 20%, #241a04 0%, #0e0b02 50%, #1a1408 100%); display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+.landing-particles { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+.glow { position: fixed; border-radius: 50%; filter: blur(120px); pointer-events: none; z-index: 0; }
+.glow-tl { width: 500px; height: 500px; background: radial-gradient(circle, #C9A84C22, transparent 70%); top: -150px; left: -150px; }
+.glow-br { width: 400px; height: 400px; background: radial-gradient(circle, #8B691422, transparent 70%); bottom: -100px; right: -100px; }
+.landing-hero { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 40px 24px; max-width: 640px; animation: fadeUp 1s ease both; }
+.landing-logo-wrap { margin-bottom: 24px; }
+.logo-ring { width: 110px; height: 110px; border-radius: 50%; background: radial-gradient(circle at 40% 40%, rgba(201,168,76,0.15), rgba(201,168,76,0.03)); border: 1px solid rgba(201,168,76,0.3); display: flex; align-items: center; justify-content: center; box-shadow: 0 0 40px rgba(201,168,76,0.12); }
+.logo-svg { width: 72px; height: 72px; }
+.landing-brand { font-family: 'Playfair Display', serif; font-size: clamp(48px, 10vw, 76px); font-weight: 900; letter-spacing: 12px; line-height: 1; margin-bottom: 10px; display: flex; gap: 10px; }
+.brand-share { background: linear-gradient(135deg, #E8C96A, #C9A84C); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.brand-up { background: linear-gradient(135deg, #C9A84C, #8B6914); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.landing-tagline { font-family: 'Cormorant Garamond', serif; font-size: clamp(12px, 2.5vw, 15px); letter-spacing: 5px; color: #C9A84CAA; margin-bottom: 18px; font-style: italic; }
+.tq { font-size: 18px; color: #C9A84C66; font-style: normal; }
+.landing-divider { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+.dl { flex: 1; max-width: 80px; height: 1px; background: linear-gradient(to right, transparent, rgba(201,168,76,0.4)); }
+.dl:last-child { background: linear-gradient(to left, transparent, rgba(201,168,76,0.4)); }
+.dd { width: 6px; height: 6px; background: var(--gold); transform: rotate(45deg); opacity: 0.7; }
+.landing-quote { font-family: 'Cormorant Garamond', serif; font-size: clamp(15px, 3vw, 19px); line-height: 1.7; color: #C9A84C99; margin-bottom: 24px; font-weight: 300; }
+.landing-pills { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 32px; }
+.pill { padding: 7px 15px; background: rgba(201,168,76,0.08); border: 1px solid rgba(201,168,76,0.2); border-radius: 100px; font-size: 12px; color: #C9A84CBB; transition: all 0.2s; }
+.pill:hover { background: rgba(201,168,76,0.15); color: var(--gold); transform: translateY(-2px); }
+.landing-cta { display: inline-flex; align-items: center; gap: 12px; padding: 15px 40px; background: linear-gradient(135deg, #8B6914, #C9A84C); border-radius: 100px; color: #1A1408; font-family: 'Jost', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 4px; text-decoration: none; box-shadow: 0 8px 32px rgba(201,168,76,0.3); transition: all 0.3s; margin-bottom: 18px; }
+.landing-cta:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(201,168,76,0.45); }
+.landing-cta svg { transition: transform 0.2s; }
+.landing-cta:hover svg { transform: translateX(4px); }
+.landing-signin { font-size: 13px; color: #8B7A5A; }
+.landing-signin a { color: var(--gold); text-decoration: none; font-weight: 500; }
+.landing-footer { position: relative; z-index: 1; padding: 20px; font-size: 12px; color: #3D2E0A; letter-spacing: 2px; display: flex; gap: 12px; align-items: center; }
+.footer-dot { color: var(--gold); opacity: 0.4; }

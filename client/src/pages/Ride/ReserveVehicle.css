@@ -1,0 +1,57 @@
+.reserve-page { min-height: 100vh; background: radial-gradient(ellipse at 60% 0%, #0a1929 0%, var(--ink) 55%); }
+.reserve-main { max-width: 1100px; margin: 0 auto; padding: 32px 24px; }
+
+.reserve-header { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 28px; flex-wrap: wrap; }
+.back-btn { background: none; border: none; color: var(--text-muted); font-family: 'Jost', sans-serif; font-size: 13px; cursor: pointer; padding: 0; margin-top: 6px; white-space: nowrap; transition: color 0.2s; }
+.back-btn:hover { color: var(--gold); }
+.reserve-title { font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 700; color: #64B5F6; }
+.reserve-sub { font-family: 'Cormorant Garamond', serif; font-size: 15px; color: var(--text-muted); margin-top: 4px; }
+.add-vehicle-btn { margin-left: auto; padding: 10px 20px; background: rgba(33,150,243,0.1); border: 1px solid rgba(33,150,243,0.4); border-radius: 100px; color: #64B5F6; font-family: 'Jost', sans-serif; font-size: 13px; font-weight: 600; cursor: pointer; white-space: nowrap; transition: all 0.2s; }
+.add-vehicle-btn:hover { background: rgba(33,150,243,0.2); }
+
+.vehicle-form { background: rgba(33,150,243,0.04); border: 1px solid rgba(33,150,243,0.2); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 14px; margin-bottom: 28px; animation: fadeUp 0.2s ease; }
+.vehicle-form-title { font-family: 'Playfair Display', serif; font-size: 18px; color: #64B5F6; }
+
+.petrol-toggle { display: flex; align-items: center; }
+.toggle-label { display: flex; align-items: center; gap: 10px; cursor: pointer; }
+.toggle-label input[type="checkbox"] { width: 18px; height: 18px; accent-color: #2196F3; cursor: pointer; }
+.toggle-text { font-size: 14px; color: var(--cream); }
+
+.vehicle-search { width: 100%; padding: 12px 20px; background: rgba(33,150,243,0.06); border: 1px solid rgba(33,150,243,0.2); border-radius: 100px; color: var(--cream); font-family: 'Jost', sans-serif; font-size: 14px; outline: none; margin-bottom: 28px; transition: border-color 0.2s; }
+.vehicle-search:focus { border-color: #2196F3; }
+.vehicle-search::placeholder { color: var(--text-muted); }
+
+.vehicles-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+@media (max-width: 900px) { .vehicles-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .vehicles-grid { grid-template-columns: 1fr; } }
+
+.vehicle-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 10px; transition: all 0.25s; animation: fadeUp 0.3s ease; }
+.vehicle-card:hover { border-color: rgba(33,150,243,0.4); transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.3); }
+
+.vehicle-card-top { display: flex; justify-content: space-between; align-items: center; }
+.vehicle-type-badge { font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: #64B5F6; background: rgba(33,150,243,0.1); padding: 4px 10px; border-radius: 100px; border: 1px solid rgba(33,150,243,0.25); }
+.vehicle-rate { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; color: var(--gold); }
+.vehicle-rate span { font-size: 13px; color: var(--text-muted); font-family: 'Jost', sans-serif; font-weight: 400; }
+
+.vehicle-company { font-family: 'Playfair Display', serif; font-size: 17px; font-weight: 600; color: var(--cream); }
+.vehicle-desc { font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+
+.vehicle-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.vehicle-petrol { font-size: 11px; padding: 4px 10px; border-radius: 100px; border: 1px solid; }
+.petrol-yes { color: #4CAF50; border-color: rgba(76,175,80,0.3); background: rgba(76,175,80,0.08); }
+.petrol-no { color: var(--text-muted); border-color: rgba(255,255,255,0.1); background: rgba(255,255,255,0.03); }
+
+.vehicle-footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.vehicle-owner { display: flex; align-items: center; gap: 8px; }
+.vehicle-avatar { width: 28px; height: 28px; border-radius: 50%; background: rgba(33,150,243,0.15); display: flex; align-items: center; justify-content: center; font-size: 12px; color: #64B5F6; overflow: hidden; border: 1px solid rgba(33,150,243,0.25); }
+.vehicle-avatar img { width: 100%; height: 100%; object-fit: cover; }
+.vehicle-owner-name { font-size: 12px; font-weight: 600; color: var(--cream); }
+.vehicle-owner-sub { font-size: 11px; color: var(--text-muted); }
+.vehicle-actions { display: flex; gap: 8px; }
+.vehicle-contact { padding: 7px 14px; background: rgba(33,150,243,0.1); border: 1px solid rgba(33,150,243,0.3); border-radius: 8px; color: #64B5F6; font-family: 'Jost', sans-serif; font-size: 12px; text-decoration: none; transition: all 0.2s; }
+.vehicle-contact:hover { background: rgba(33,150,243,0.2); }
+.vehicle-delete { padding: 7px 14px; background: rgba(214,78,78,0.08); border: 1px solid rgba(214,78,78,0.3); border-radius: 8px; color: #D64E4E; font-family: 'Jost', sans-serif; font-size: 12px; cursor: pointer; transition: all 0.2s; }
+.vehicle-delete:hover { background: rgba(214,78,78,0.15); }
+
+.vehicles-loading { text-align: center; padding: 40px; color: var(--text-muted); }
+.vehicles-empty { text-align: center; padding: 60px 20px; color: var(--text-muted); font-family: 'Cormorant Garamond', serif; font-size: 18px; display: flex; flex-direction: column; align-items: center; gap: 12px; }

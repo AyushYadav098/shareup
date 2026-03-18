@@ -1,0 +1,31 @@
+.ride-landing { min-height: 100vh; background: radial-gradient(ellipse at 50% 0%, #1a0b2e 0%, var(--ink) 60%); }
+
+.ride-landing-main { max-width: 900px; margin: 0 auto; padding: 48px 24px; }
+
+.ride-landing-hero { text-align: center; margin-bottom: 48px; animation: fadeUp 0.6s ease; }
+.ride-landing-icon { font-size: 64px; margin-bottom: 16px; }
+.ride-landing-title { font-family: 'Playfair Display', serif; font-size: clamp(32px, 6vw, 48px); font-weight: 900; background: linear-gradient(135deg, #CE93D8, #9C27B0); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 12px; }
+.ride-landing-sub { font-family: 'Cormorant Garamond', serif; font-size: 18px; color: var(--text-muted); line-height: 1.7; }
+
+.ride-options { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-bottom: 36px; }
+@media (max-width: 640px) { .ride-options { grid-template-columns: 1fr; } }
+
+.ride-option-card { position: relative; overflow: hidden; background: var(--card-bg); border: 1px solid var(--border); border-radius: 24px; padding: 36px 32px; cursor: pointer; display: flex; flex-direction: column; gap: 14px; transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s; animation: fadeUp 0.5s ease both; }
+.ride-option-card:hover { transform: translateY(-6px); box-shadow: 0 20px 60px rgba(0,0,0,0.4); }
+.ride-option-card:first-child:hover { border-color: rgba(156,39,176,0.5); }
+.ride-option-card:last-child:hover  { border-color: rgba(33,150,243,0.5); }
+
+.ride-option-glow { position: absolute; inset: 0; opacity: 0; transition: opacity 0.25s; }
+.ride-option-card:hover .ride-option-glow { opacity: 1; }
+
+.ride-option-emoji { font-size: 48px; z-index: 1; }
+.ride-option-title { font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 700; color: var(--cream); z-index: 1; }
+.ride-option-desc { font-size: 14px; color: var(--text-muted); line-height: 1.6; z-index: 1; }
+.ride-option-features { list-style: none; display: flex; flex-direction: column; gap: 6px; z-index: 1; }
+.ride-option-features li { font-size: 13px; color: var(--text-muted); }
+
+.ride-option-btn { align-self: flex-start; padding: 10px 22px; background: transparent; border: 1px solid; border-radius: 100px; font-family: 'Jost', sans-serif; font-size: 13px; font-weight: 600; cursor: pointer; z-index: 1; transition: all 0.2s; letter-spacing: 1px; }
+.ride-option-card:hover .ride-option-btn { transform: translateX(4px); }
+
+.ride-back-btn { display: block; margin: 0 auto; background: none; border: none; color: var(--text-muted); font-family: 'Jost', sans-serif; font-size: 13px; cursor: pointer; transition: color 0.2s; }
+.ride-back-btn:hover { color: var(--gold); }

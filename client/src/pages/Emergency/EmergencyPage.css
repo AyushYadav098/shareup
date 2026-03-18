@@ -1,0 +1,46 @@
+.emergency-page { min-height: 100vh; background: radial-gradient(ellipse at 50% 0%, #2a0505 0%, var(--ink) 60%); }
+.emergency-main { max-width: 760px; margin: 0 auto; padding: 32px 24px; }
+
+.emergency-header { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 28px; flex-wrap: wrap; }
+.back-btn { background: none; border: none; color: var(--text-muted); font-family: 'Jost', sans-serif; font-size: 13px; cursor: pointer; padding: 0; margin-top: 6px; white-space: nowrap; transition: color 0.2s; }
+.back-btn:hover { color: var(--gold); }
+.emergency-title-wrap { flex: 1; }
+.emergency-title { font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 700; color: #D64E4E; }
+.emergency-sub { font-family: 'Cormorant Garamond', serif; font-size: 15px; color: var(--text-muted); margin-top: 4px; }
+
+.notif-btn { padding: 9px 16px; border-radius: 100px; border: 1px solid rgba(214,78,78,0.4); background: rgba(214,78,78,0.08); color: #D64E4E; font-family: 'Jost', sans-serif; font-size: 12px; cursor: pointer; white-space: nowrap; transition: all 0.2s; }
+.notif-btn.notif-on { border-color: rgba(76,175,80,0.4); background: rgba(76,175,80,0.08); color: #4CAF50; }
+.notif-btn:hover { opacity: 0.8; }
+
+.post-emergency-btn { width: 100%; padding: 16px; background: linear-gradient(135deg, #5a0f0f, #D64E4E); border: none; border-radius: 12px; color: white; font-family: 'Jost', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 2px; cursor: pointer; margin-bottom: 20px; transition: opacity 0.2s, transform 0.1s; box-shadow: 0 8px 32px rgba(214,78,78,0.3); }
+.post-emergency-btn:hover { opacity: 0.9; transform: translateY(-2px); }
+
+.emergency-form { background: rgba(214,78,78,0.05); border: 1px solid rgba(214,78,78,0.25); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 14px; margin-bottom: 28px; animation: fadeUp 0.2s ease; }
+.emergency-form-title { font-family: 'Playfair Display', serif; font-size: 16px; color: #D64E4E; }
+
+.emergency-feed { display: flex; flex-direction: column; gap: 16px; }
+.feed-loading { text-align: center; padding: 40px; color: var(--text-muted); }
+.feed-empty { text-align: center; padding: 60px 20px; color: var(--text-muted); font-family: 'Cormorant Garamond', serif; font-size: 18px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+
+.emergency-card { background: rgba(214,78,78,0.06); border: 1px solid rgba(214,78,78,0.3); border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 12px; animation: fadeUp 0.3s ease; transition: border-color 0.2s; }
+.emergency-card:hover { border-color: rgba(214,78,78,0.5); }
+.emergency-card.resolved { opacity: 0.5; }
+
+.ecard-top { display: flex; justify-content: space-between; align-items: center; }
+.ecard-badge { font-size: 11px; font-weight: 700; letter-spacing: 2px; color: #D64E4E; background: rgba(214,78,78,0.12); padding: 4px 10px; border-radius: 100px; border: 1px solid rgba(214,78,78,0.2); }
+.ecard-time { font-size: 12px; color: var(--text-muted); }
+.ecard-title { font-family: 'Playfair Display', serif; font-size: 18px; color: var(--cream); }
+.ecard-desc { font-size: 14px; color: var(--text-muted); line-height: 1.5; }
+
+.ecard-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+.ecard-author { display: flex; align-items: center; gap: 10px; }
+.ecard-avatar { width: 34px; height: 34px; border-radius: 50%; background: rgba(214,78,78,0.15); border: 1px solid rgba(214,78,78,0.3); display: flex; align-items: center; justify-content: center; font-size: 14px; color: #D64E4E; overflow: hidden; }
+.ecard-avatar img { width: 100%; height: 100%; object-fit: cover; }
+.ecard-name { font-size: 13px; font-weight: 600; color: var(--cream); }
+.ecard-meta { font-size: 11px; color: var(--text-muted); }
+
+.ecard-actions { display: flex; gap: 8px; align-items: center; }
+.ecard-call { padding: 8px 18px; background: rgba(214,78,78,0.15); border: 1px solid rgba(214,78,78,0.4); border-radius: 8px; color: #D64E4E; font-family: 'Jost', sans-serif; font-size: 13px; font-weight: 600; text-decoration: none; transition: all 0.2s; }
+.ecard-call:hover { background: rgba(214,78,78,0.25); }
+.ecard-delete { padding: 8px 12px; background: transparent; border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: var(--text-muted); cursor: pointer; font-size: 14px; transition: all 0.2s; }
+.ecard-delete:hover { border-color: rgba(214,78,78,0.4); color: #D64E4E; }
